@@ -1,7 +1,7 @@
 # Z Apocalypse
 ## Z Apocalypse Requirements
 * Student Name: James Patrick Arellano
-* Student Name: Rayan
+* Student Name: Rayan Yousuf Syed
 ## Description
 The survivor in this game is moved around by the player to avoid being eaten by the zombies. Also, the survivor can kill the zombies by picking up a random weapon on the ground.
 ## User Requirements
