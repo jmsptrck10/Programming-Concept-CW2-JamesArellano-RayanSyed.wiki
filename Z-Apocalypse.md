@@ -11,7 +11,7 @@ The survivor in this game is moved around by the player to avoid being eaten by 
 4. The zombies will chase the survivor, and if they collide with the survivor, the survivor loses health points (starting health point is 1).
 5. There are hearts that are spawned randomly on the ground.
 6. If the survivor collides with a heart, the health points are increased (3 health points max).
-7. If the survivor stays uneaten by zombies until the time is up, the user wins the game (3-5 minutes).
+7. If the survivor stays uneaten by zombies until the time is up, the user wins the game (3-5 minutes)
 
 ## Proposed Development 
 * IDE (not finalised, please suggest the best option.)
