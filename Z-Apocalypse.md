@@ -3,17 +3,17 @@
 * Student Name: James Patrick Arellano
 * Student Name: Rayan Yousuf Syed
 ## Description
-The survivor in this game is moved around by the player to avoid being eaten by the zombies. Also, the survivor can kill the zombies by picking up a random weapon on the ground.
+This game is about a survivor who is surviving a zombie apocalypse by avoiding/eliminating the zombies.
 ## User Requirements
-1. The user can move the survivor around in four directions.
-2. The weapons are spawned randomly on the ground.
-3. If a survivor collides with a weapon, the weapon is equipped on the survivor, allowing them to shoot approaching zombies and kill them. 
-4. The zombies will chase the survivor, and if they collide with the survivor, the survivor loses health points (starting health point is 1).
-5. There are hearts that are spawned randomly on the ground.
-6. If the survivor collides with a heart, the health points are increased (3 health points max).
-7. If the survivor stays uneaten by zombies until the time is up, the user wins the game (3-5 minutes)
+1. The user can move the survivor around in the environment by using the arrow keys.
+2. the user can use the mouse to aim and shoot by clicking the left or right buttons on the mouse.
+3. the user earns 5 cash by eliminating 1 zombie and to upgrade your weapon you need 150 cash each time (the user can only upgrade their weapon twice and to upgrade the weapon the user would have to click the anchor icon on the top right of the environment).
+4. The zombies will chase the survivor, and if they collide with the survivor, the survivor's health decreases gradually.
+5. The game has 3 levels and each level is 2 minutes.
+6. After each level the movement speed and the quantity of zombies increases.
+7. If the survivor stays uneaten by zombies until the time is up, the user wins the game (game length 6 minutes).
 
 ## Proposed Development 
-* IDE (not finalised, please suggest the best option.)
+* IDE: built-in.
 * Programming Language: Java
-* Game Engine (not finalised, please suggest the best option.)
+* Game Engine: Greenfoot
