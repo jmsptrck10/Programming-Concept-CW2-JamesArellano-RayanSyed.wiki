@@ -42,7 +42,7 @@ Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
 Environment | Myworld | Display the game environment on screen| Display the game environment on screen| ok
 
-## Black Box Tests on Main Character
+## Black Box Tests on Scoreboard
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
