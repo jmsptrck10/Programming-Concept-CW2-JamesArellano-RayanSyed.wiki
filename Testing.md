@@ -20,20 +20,20 @@ The application has the following features:
 ### Environment display
 ![test1](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/Test1.jpg?raw=true)
 ### Scoreboard (score, cash, and level)
-![test2]()
+![test2](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test2.jpg?raw=true)
 ### Main Character
-![test3](h)
+![test3](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test3.jpg?raw=true)
 ### Zombies
-![test4]()
+![test4](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test4.jpg?raw=true)
 ### PLayer's Health Bar
-![test5]()
+![test5](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test5.jpg?raw=true)
 ### Upgrade Button
-![test6]()
+![test6](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test6.jpg?raw=true)
 ### Gun Projectile (with upgrades)
-![test7]()
+![test7](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/Test7.jpg?raw=true)
 ### Print text "Win" or "Lose"
-![test8.1]()
-![test8.2]()
+![test8.1](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test8.1.jpg?raw=true)
+![test8.2](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test8.2.jpg?raw=true)
 
 
 Test | Data | Expected Result | Actual Result | Comment
