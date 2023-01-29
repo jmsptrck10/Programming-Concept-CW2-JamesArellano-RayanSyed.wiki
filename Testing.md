@@ -40,27 +40,15 @@ The application has the following features:
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Environment | Myworld | display the game environment on screen| display the game environment on screen| ok
 
 ## Black Box Tests on Main Character
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Scoreboard | score | display score based on player's zombie kills on the top right of the screen | display score based on player's zombie kills on the top right of the screen   | ok
+Scoreboard | cash| display cash accumulated every zombie kill on the top right of the screen  | display cash accumulated every zombie kill on the top right of the screen | ok
+Scoreboard | level| display current level which changes every 60 seconds | display current level which changes every 60 seconds | ok
 
 ## Black Box Tests on Environment
 
@@ -79,7 +67,7 @@ Menu Choice | choice = "0" | Error Message | Error Message | and try again
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Zombie | spawn | Add Song Called | Add Song called | ok
 Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
 Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
 Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
