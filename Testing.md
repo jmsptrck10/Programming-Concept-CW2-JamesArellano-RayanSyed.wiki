@@ -50,18 +50,18 @@ Scoreboard | score | display score based on player's zombie kills on the top rig
 Scoreboard | cash| display cash accumulated every zombie kill on the top right of the screen  | display cash accumulated every zombie kill on the top right of the screen | ok
 Scoreboard | level| display current level which changes every 60 seconds | display current level which changes every 60 seconds | ok
 
-## Black Box Tests on Environment
+## Black Box Tests on Main Character
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Main Character | move up | The character moves north using the up arrow key | The character moves north using the up arrow key| ok
+Main Character | move down | The character moves south using the down arrow key | The character moves south using the down arrow key | ok
+Main Character | move left | The character moves west using the left arrow key | The character moves west using the left arrow key | ok
+Main Character | move right | The character moves east using the right arrow key | The character moves east using the right arrow key | ok
+Main Character | face up | The character faces north when the mouse cursor is dragged up | The character faces north when the mouse cursor is dragged up| ok
+Main Character| face down | The character faces south when the mouse cursor is dragged down | The character faces south when the mouse cursor is dragged down  | ok
+Main Character | face left| The character faces west when the mouse cursor is dragged left | The character faces west when the mouse cursor is dragged left | ok
+Main Character| face right | The character faces east when the mouse cursor is dragged right | The character faces east when the mouse cursor is dragged right | ok
 
 ## Black Box Tests on Zombies
 
