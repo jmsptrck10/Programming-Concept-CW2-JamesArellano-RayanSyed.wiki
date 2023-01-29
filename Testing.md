@@ -17,7 +17,7 @@ The application has the following features:
 
 ## Testing
 
-### Environment display
+### Environment 
 ![test1](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/Test1.jpg?raw=true)
 ### Scoreboard (score, cash, and level)
 ![test2](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test2.jpg?raw=true)
@@ -25,7 +25,7 @@ The application has the following features:
 ![test3](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test3.jpg?raw=true)
 ### Zombies
 ![test4](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test4.jpg?raw=true)
-### PLayer's Health Bar
+### Player's Health Bar
 ![test5](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test5.jpg?raw=true)
 ### Upgrade Button
 ![test6](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test6.jpg?raw=true)
@@ -36,8 +36,106 @@ The application has the following features:
 ![test8.2](https://github.com/jmsptrck10/Programming-Concept-CW2-JamesArellano-RayanSyed/blob/main/Testing%20SS/test8.2.jpg?raw=true)
 
 
+## Black Box Tests on Environment
+
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
 Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
 Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
 Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Main Character
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Environment
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Zombies
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Player's health bar
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Upgrade button
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Gun projectile
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Print text "Win" or "Lose"
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
+Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
+Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
+Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
+Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
