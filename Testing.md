@@ -40,15 +40,15 @@ The application has the following features:
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Environment | Myworld | display the game environment on screen| display the game environment on screen| ok
+Environment | Myworld | Display the game environment on screen| Display the game environment on screen| ok
 
 ## Black Box Tests on Main Character
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Scoreboard | score | display score based on player's zombie kills on the top right of the screen | display score based on player's zombie kills on the top right of the screen   | ok
-Scoreboard | cash| display cash accumulated every zombie kill on the top right of the screen  | display cash accumulated every zombie kill on the top right of the screen | ok
-Scoreboard | level| display current level which changes every 60 seconds | display current level which changes every 60 seconds | ok
+Scoreboard | score | Display score based on player's zombie kills on the top right of the screen | Display score based on player's zombie kills on the top right of the screen | ok
+Scoreboard | cash| Display cash accumulated every zombie kill on the top right of the screen  | Display cash accumulated every zombie kill on the top right of the screen | ok
+Scoreboard | level| Display current level which changes every 60 seconds | Display current level which changes every 60 seconds | ok
 
 ## Black Box Tests on Main Character
 
@@ -67,63 +67,36 @@ Main Character| face right | The character faces east when the mouse cursor is d
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Zombie | spawn | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Zombie | spawn | Generates zombies in the environment randomly | Generates zombies in the environment randomly | ok
+Zombie | movemnt| The spawned zombies will move forwards to the main character | The spawned zombies will move forwards to the main character  | ok
+Zombie | health | The zombies will die and disappear if collided with 2 projectiles | The zombies will die and disappear if collided with 2 projectiles | ok
+
 
 ## Black Box Tests on Player's health bar
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Player's health bar | health | The player will lose health and die if collided with a zombie six times | The player will lose health and die if collided with a zombie six times | ok
 
 ## Black Box Tests on Upgrade button
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Upgrade button | display | The upgrade button will display on the top right of the environment | The upgrade button will display on the top right of the environment | ok
+Upgrade button | disappear | The upgrade button disappears after the second upgrade of the gun | The upgrade button disappears after the second upgrade of the gun | ok
 
 ## Black Box Tests on Gun projectile
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Gun projectile | Gun projectile | The main character shoots one bullet towards | The main character shoots one bullet towards | ok
+Gun projectile | Gun projectile upgrade 1 | After the upgrade, the main character shoots two bullets towards | After the upgrade, the main character shoots two bullets towards | ok
+Gun projectile | Gun projectile upgrade 2 | After the second upgrade, the main character shoots three bullets towards | After the second upgrade, the main character shoots three bullets towards  | ok
+
 
 ## Black Box Tests on Print text "Win" or "Lose"
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Menu Choice | choice = 1 | Add Song Called | Add Song called | ok
-Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
-Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
-Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
-Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "0" | Error Message | Error Message | and try again
+Print text "Win" or "Lose" | Win | When the game is finished, "Congratulations, You Win!" text will print on the middle of the screen  | When the game is finished, "Congratulations, You Win!" text will print on the middle of the screen  | ok
+Print text "Win" or "Lose" | Lose |  When the main character dies before the game is finished, "You Lose" + "the time that the player survives" text will print on the middle of the screen |  When the main character dies before the game is finished, "You Lose" + "the time that the player survives" text will print on the middle of the screen | ok
